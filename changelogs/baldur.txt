@@ -8,51 +8,35 @@ Notes:
 
 Device changes:
 ==============================
-Kernel: Update to Linux 6.18
-GameTuning: Reach the target refresh rate with frame interpolation in extreme refresh rate mode
-Settings: Show the device picture on the model page
-WiFi: Ship the wireless regulatory database
-Firmware: Update the stock base to ZUXOS 2.5.10.055
+Audio: Leave spatial audio off for headphones connected for the first time
 
 Unofficial ROM changes:
 ==============================
-Bluetooth: Add aptX Adaptive audio
-Shell: FloatingWindows: Drag an app handle to a screen corner to open a mini window, or a caption to the top to maximize
-SystemUI: DynamicIsland: Add a glowing seek bar, cover spin and animated buttons to the ColorOS media card
-SystemUI: DynamicIsland: Add the in-call card to ColorOS popups and the voiceprint animation to the collapsed island
-SystemUI: DynamicIsland: Light the edges of ColorOS glass cards and stop graying the colours behind them
-SystemUI: DynamicIsland: Fix ColorOS cards opening under the camera, blocking pull-downs and crashing with Liquid Glass
-SystemUI: Media: Keep playing media active after an old session times out and reload lyrics in another player
-SystemUI: ColorOS QS: Follow the QS column setting on tablets and use six split shade columns in landscape
-SystemUI: ColorOS QS: Smooth the panel opening and the lock screen panel closing
-SystemUI: ColorOS QS: Draw active tile bubbles, off pill icons and tablet footer buttons as glass
-SystemUI: ColorOS QS: Fix tile glass glitches and dark flashes when the shade opens or closes
-SystemUI: ColorOS QS: Show the do not disturb moon only for do not disturb
-SystemUI: LiquidGlass: Draw notification cards in every QS style, footer buttons and the lock screen pill as glass
-SystemUI: LiquidGlass: Show the dual tone shade and lighter tints under the ColorOS panel
-GameSpace: Hide danmaku outside fullscreen and fix games that open several windows
-Display: Keep the highest refresh rate after unlocking in extreme refresh rate mode
-Spoof: Stop applying the Play Integrity Fix config while its switch is off
-Audio: Apply audio setting changes right away instead of after a reboot
-Settings: Gather the always-on display options on its settings page
-Evolver: Add a cloned apps manager with home screen shortcuts; clones no longer get the ROM's extra apps
-Sidebar: Open the smart clipboard from a panel button
+Bluetooth: Add SSC audio with a UHQ switch in the device details and AAC-ELD audio for compatible earbuds
+BtHelper: Identify AirPods models from the Bluetooth connection and show specific names for AirPods Pro 2 and 3
+BtHelper: Add spatial audio and head tracking for compatible earbuds, shown in their Bluetooth settings
+BtHelper: Recognize AirPods 5 and show it with the AirPods 4 artwork
+BtHelper: Remove AirPods settings that external apps can control
+Settings: Add a Device ID compatibility switch to the Bluetooth device details of supported earbuds
+Audio: Spatialize stereo media with head tracking on Bluetooth headphones
+Settings: Fix the Bluetooth codec row with LE Audio on or a disconnected headset, and keep the device type after calls
+SystemUI: DynamicIsland: Open ColorOS popups at the island after rotation and below the landscape camera hole
+SystemUI: LiquidGlass: Darken the dual tone shade in the light theme
+DolbyVision: Stop wrong colours from flashing while the display brightness changes during playback
+Updater: Fix Install staying disabled after a service restart and keep an imported package of the running build listed
 
 Notable ROM changes:
 ==============================
-SystemUI: Add the Remix QS panel style with its customizer, themes and slider layouts
-SystemUI: DynamicBar: Morph chips into the expanded panel, with haptics and press feedback
-SystemUI: Add drawn plug-in charging animations in several styles
-SystemUIGoogle: ambientmusic: Feed Now Playing to the dynamic island
-SystemUI: Improve taskbars and brightness on connected displays
-Evolver: Fonts: Add a font page with live previews, downloadable Google Fonts and downloadable emoji styles
-Evolver: Add live previews for Pulse and charging animations
-Boot animation: Add an online catalog of downloadable styles
-TrickyStore: Harden attestation, extract keyboxes from captures and stop serving apps while switched off
-Allow signature spoofing for ReVanced GmsCore
-Key actions: Add power menu, contextual search, silence call, open app and quick tap actions
-App lock: Lock Settings too, honor the timeout after leaving an app and use Sandbox's unlock prompt
-Settings: Allow customizing volume stream steps
-Media: Play AC3, E-AC3 and DTS audio in MKV, MP4 and Blu-ray streams
-OmniJaws: Redesign the forecast cards and icon pack picker, and add an air quality scale and new icon packs
-dolby: Polish Material 3 Expressive UI redesign
+DisplayRotation: Honor config_allowAllRotations the right way
+SystemUI: DynamicBar: Add a card style option, live charging details and call speaker and mute toggles
+TrickyStore: Add an auto-target switch for new apps and show keybox details for device keyboxes
+core: pif: Spoof the ATTESTATION fields and vendor device-id props
+base: Extend volume stream steps to ring and notifications [1/2]
+services: Add Blackhole screen off animation [1/2]
+SystemUI: Clipboard: Allow smart action chips to launch their activity
+SystemUI: Hide network traffic first when status icons overflow
+SystemUI: Fix custom lockscreen clocks across rotation and stale clock plugin registrations
+clocks: Ship the LMO clocks in the Words plugin package
+SystemUIGoogle: Keep Now Playing above keyguard indications
+OmniJaws: Add hourly forecast tabs, daily forecast notifications, precipitation chance and amount, pull to refresh and a launcher icon
+extras: fonts: Update Google Sans and use Google Sans Text for Cyrillic, Greek and Hebrew
