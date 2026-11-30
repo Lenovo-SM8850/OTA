@@ -8,35 +8,12 @@ Notes:
 
 Device changes:
 ==============================
-Audio: Leave spatial audio off for headphones connected for the first time
 
 Unofficial ROM changes:
 ==============================
-Bluetooth: Add SSC audio with a UHQ switch in the device details and AAC-ELD audio for compatible earbuds
-BtHelper: Identify AirPods models from the Bluetooth connection and show specific names for AirPods Pro 2 and 3
-BtHelper: Add spatial audio and head tracking for compatible earbuds, shown in their Bluetooth settings
-BtHelper: Recognize AirPods 5 and show it with the AirPods 4 artwork
-BtHelper: Remove AirPods settings that external apps can control
-Settings: Add a Device ID compatibility switch to the Bluetooth device details of supported earbuds
-Audio: Spatialize stereo media with head tracking on Bluetooth headphones
-Settings: Fix the Bluetooth codec row with LE Audio on or a disconnected headset, and keep the device type after calls
-SystemUI: DynamicIsland: Open ColorOS popups at the island after rotation and below the landscape camera hole
-SystemUI: LiquidGlass: Darken the dual tone shade in the light theme
-DolbyVision: Stop wrong colours from flashing while the display brightness changes during playback
-Updater: Fix Install staying disabled after a service restart and keep an imported package of the running build listed
+Settings: Stop showing Connecting and hiding the battery for a headset whose audio is connected
 
 Notable ROM changes:
 ==============================
-DisplayRotation: Honor config_allowAllRotations the right way
-SystemUI: DynamicBar: Add a card style option, live charging details and call speaker and mute toggles
-TrickyStore: Add an auto-target switch for new apps and show keybox details for device keyboxes
-core: pif: Spoof the ATTESTATION fields and vendor device-id props
-base: Extend volume stream steps to ring and notifications [1/2]
-services: Add Blackhole screen off animation [1/2]
-SystemUI: Clipboard: Allow smart action chips to launch their activity
-SystemUI: Hide network traffic first when status icons overflow
-SystemUI: Fix custom lockscreen clocks across rotation and stale clock plugin registrations
-clocks: Ship the LMO clocks in the Words plugin package
-SystemUIGoogle: Keep Now Playing above keyguard indications
-OmniJaws: Add hourly forecast tabs, daily forecast notifications, precipitation chance and amount, pull to refresh and a launcher icon
-extras: fonts: Update Google Sans and use Google Sans Text for Cyrillic, Greek and Hebrew
+SystemUI: DynamicBar: Show synced lyrics in the expanded media card and on the lock screen, with lyrics settings, and open the media app on long-press
+SystemUI: keyguard: Show weather on custom clock styles with the lockscreen weather switch, replacing the custom clock weather switch, and make the Smartspace switch work
