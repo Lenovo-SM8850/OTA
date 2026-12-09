@@ -8,39 +8,22 @@ Notes:
 
 Device changes:
 ==============================
-Firmware: Update the stock base to ZUXOS 2.5.10.084
-Lights: Turn off the notification light six seconds after an alert
-Dolby: Preset Movie and Music app profiles and switch app profiles by the playing app
-VideoMotion: Fix frame interpolation having no effect on AVC and HEVC video
+Haptics: Add slider, taskbar and home gesture haptics, and scale clicks with vibration strength
+Haptics: Fix double clicks and camera-open motor sync
+Audio: Route earpiece output to the speaker and default microphone capture to the speaker microphone
+TrickyStore: Enable by default
 
 Unofficial ROM changes:
 ==============================
-SystemUI: DualShade: Open only the swiped side of the split shade and keep it across rotation
-SystemUI: QS: Fit tile rows to the panel height
-Shell: DesktopMode: Remember the desktop mode choice per keyboard and external display, and show Home behind desktop windows on the built-in display
-Shell: FloatingWindows: Drag a floating window into a corner for mini mode, and land handle drags where the preview shows, with haptic feedback
-Updater: Add a changelog link to the overflow menu
-Settings: Add a card with AirPods control apps to Bluetooth device details
-GameSpace: Keep the game's reduced window blur while Overview is open
-GameSpace: Fix three-finger actions staying disabled after an interrupted game session
-GameSpace: Keep the resolution downscale and loading boost when a closed game is launched again
-GameSpace: Stop the confirming second swipe from cancelling the shade pull in games that show the status bar
+Dolby: Stop volume leveling from fighting volume changes during music playback
+Dolby: Bypass processing for system and call sounds when no music is playing
+Dolby: Keep low-latency audio available and skip reprocessing already spatialized audio
+Settings: Hide double-tap to check and stop a saved value from blocking double tap to wake
+SystemUI: QS: Remix: Remove glass behind chip-only tiles
+SystemUI: QS: Remix: Stop clipping tile shadows on single-page panels
+SystemUI: QS: Nothing: Use six columns in landscape
 
 Notable ROM changes:
 ==============================
-SystemUI: Add a dual shade layout and MyUI, Harmony and One UI Quick Settings panel styles, and update the ColorOS tablet panel
-SystemUI: DynamicIsland: Redesign the island and its media and call cards, replacing the ColorOS style option, and add lock screen, padding, status glow and lyrics translation settings
-SystemUI: Volume: Add expandable, ColorOS, One UI and MyUI volume panel styles with a live preview in Evolver
-SystemUI: Add selectable media seek bar styles for the shade and Dynamic Island players
-Evolver: Switch each part of the ColorOS look on its own, add a shade blur switch and a Liquid Glass preview, and update the ColorOS shade and bouncer glass
-SystemUI: ClockStyle: Keep tall lock screen clock styles at their intended size and remove the Text clock style
-sidebar: Show and label suggested apps separately
-sidebar: Use the Material 3 Expressive look with spring motion, expressive customization controls and a restyled all-apps search
-Evolver: Add open app, power menu, Circle to Search and silence call to the key action choices
-Settings: Stop the face-down detection switch from turning itself back on
-SystemUI: StatusIconContainer: Fix NetworkTraffic not showing with auto-hide
-SystemUI: Open the calendar when tapping the shade header date
-SystemUI: Match power sub-menus to the main power menu
-Evolver: PlayIntegrityFix: Add a Beta and Canary profile channel picker and show the Android version for profiles
-Evolver: TrickyStore: Add alerts for revoked or expiring keyboxes
-Keyguard: Accept PIN digits from keyboard layout character map
+services: Fix Blackhole screen-off animation
+vold: Skip full checks on clean exFAT and FAT volumes and scale the check timeout with volume size
