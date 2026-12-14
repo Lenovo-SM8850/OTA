@@ -8,40 +8,28 @@ Notes:
 
 Device changes:
 ==============================
-Camera: Add ZUI Camera with Google Lens, gallery support and a document editor for scans
-USB: Fix recovery when the USB host controller goes offline
-Updater: Notify you of the first available update and remove offers that are withdrawn
-Updater: Stop a paused installation from leaving the next update stuck on pause
+Pen: Customize writing and button actions from the pen’s Bluetooth settings
+Pen: Turn on palm rejection in handwriting apps before the pen touches the screen
+Dolby Atmos: Use the playing app’s sound profile even when it’s in the background
+LiveDisplay: Restore the display mode’s colors when you reset picture adjustments
+Settings: Find Legion Halo in search and preview lighting and frame interpolation effects
 
 Unofficial ROM changes:
 ==============================
-Audio: Detect Dolby Atmos in more Dolby Digital Plus tracks in MKV files
-SystemUI: Stop taps on split Quick Settings from reaching hidden notifications
-Dynamic Island: Keep the media player centred when switching tracks with lyrics
-Dynamic Island: Keep the status glow near the edge of the collapsed island
-Dynamic Island: Stretch cards from the island when fluid motion is on
-SystemUI: Clear paused media controls on time when a playback session is replaced
-Evolver: Fix a crash when opening power menu actions on devices without voice calling
+Dolby Vision: Fix brief brightness and color changes during video playback
+ChargingControl: Stop repeating charge limit alerts during small battery level changes
+Display: Show the correct 180° rotation setting before you change it for the first time
+LockScreen: Allow rotation while a full-screen app is behind the lock screen
+Shell: Keep desktop mode active after you close the last window
+Pen: Show a pointer when hovering and report pairing progress before Bluetooth connects
+SystemUI: One UI QS: Add playback and output controls to the idle media card
+SystemUI: ColorOS QS: Allow wide media cards and show the current audio output
+SystemUI: ColorOS QS: Highlight touches on sliders and cards and improve tile label contrast
 
 Notable ROM changes:
 ==============================
-SystemUI: Apply album art clock colors on the main thread
-services: Handle single duration vibration patterns
-wm: Fix menu only opening once on legacy apps
-Fix crash when moving floating app to split screen
-SystemUI: Survive tile components that no longer resolve
-SystemUI: don't crash when the transition leash is released before cleanup
-SystemUI: DynamicIsland: Follow window blur while a card is open
-SystemUI: DynamicIsland: Make the height scale work below 100%
-Dynamic island: Let the island be made wider
-Dynamic island: Morph Penguin island cards out of the capsule
-WallpaperDepthUtils: Keep the depth subject on gallery wallpaper changes
-QS: Draw MyUI tile icons like the other panels
-SystemUI: Recompute glass clip before each frame
-SystemUI: Hold the glass press until the tap timeout
-SystemUI: Claim sideways card drags before the shade switch
-SystemUI: Show status bar icons for groups with a silent summary
-SystemUI: DynamicBar: Loop the island media bars instead of following audio
-Evolver: Add a fluid motion switch for the Penguin island
-Settings: Keep external resolutions without 60Hz modes
-fix(A11ySuW): Unintended sync between Display and Font size sliders
+Evolver: Add 9 more screen off animations
+Settings: Add blur tint and edge highlight controls
+SystemUI: quickactions: Show live charging power in the island
+SystemUI: Fix stuck notification depth blur after unlock
+surfaceflinger: Disable background blur when protected content is visible
