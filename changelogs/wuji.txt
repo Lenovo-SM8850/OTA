@@ -8,33 +8,27 @@ Notes:
 
 Device changes:
 ==============================
-Pen: Customize writing and button actions from the pen’s Bluetooth settings
-Pen: Turn on palm rejection in handwriting apps before the pen touches the screen
-McfgLoader: Fix mobile data failing to connect on the first boot after an update
-Pen: Launch a chosen app by double-clicking the end of the Tab Pen Pro 2
-Pen: Set eraser behavior and writing vibration strength for each user
-Dolby Atmos: Use the playing app’s sound profile even when it’s in the background
-LiveDisplay: Restore the display mode’s colors when you reset picture adjustments
-Settings: Find Legion Halo in search and preview lighting and frame interpolation effects
+TrickyStore: Enable by default
+Dolby Atmos: Fix the Game and Voice profiles showing each other's icons
 
 Unofficial ROM changes:
 ==============================
-CellBroadcastReceiver: Fix Google Messages crashing when you open emergency alerts
-Dolby Vision: Fix brief brightness and color changes during video playback
-ChargingControl: Stop repeating charge limit alerts during small battery level changes
-Display: Show the correct 180° rotation setting before you change it for the first time
-LockScreen: Allow rotation while a full-screen app is behind the lock screen
-Shell: Keep desktop mode active after you close the last window
-Pen: Show a pointer when hovering and report pairing progress before Bluetooth connects
-SystemUI: Restore the HD calling indicator when IMS becomes available
-SystemUI: One UI QS: Add playback and output controls to the idle media card
-SystemUI: ColorOS QS: Allow wide media cards and show the current audio output
-SystemUI: ColorOS QS: Highlight touches on sliders and cards and improve tile label contrast
+GameSpace: Limit game touch tuning and the ratio gesture to fullscreen games
+Shell: FloatingWindows: Keep closed floating windows in Recents instead of ending the app
+Shell: FloatingWindows: Switch to a mini window only when the handle reaches a corner
+Shell: FloatingWindows: Keep Back on the floating window after you swipe in the system bars
+SystemUI: DynamicIsland: Show padded media action icons at the same size as the others
+SystemUI: Play a single click when a power button long press opens the assistant
+SystemUI: Dismiss the accessory connected popup right after pairing completes
+SystemUI: Fix the HD calling mark overlapping the signal icon and tighten its spacing
+SystemUI: ColorOS: Fix tiny network type and signal icons with a single SIM
+SystemUI: ColorOS: Draw the HD calling mark as part of the network type label
+Spoofing: Use Beta fingerprints when the Canary ones have expired
+Spoofing: TrickyStore: Check fetched keyboxes for expiry and revocation and try more sources
 
 Notable ROM changes:
 ==============================
-Evolver: Add 9 more screen off animations
-Settings: Add blur tint and edge highlight controls
-SystemUI: quickactions: Show live charging power in the island
-SystemUI: Fix stuck notification depth blur after unlock
-surfaceflinger: Disable background blur when protected content is visible
+SystemUI: Center volume dialog vertically and prevent landscape clipping
+SystemUI: Match per-app volume button style and tint with settings button
+PixelDeviceRepository: Read beta OTA metadata from anywhere in the zip
+DeskClock: Fix landscape layout stopwatch fab colors
