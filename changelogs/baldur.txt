@@ -8,24 +8,43 @@ Notes:
 
 Device changes:
 ==============================
-Touch: Fix edge rejection keeping the previous orientation when a rotation update fails
-Dolby Atmos: Fix the Game and Voice profiles showing each other's icons
+Dolby Vision: Clear a playback notification left behind after the video has ended
 
 Unofficial ROM changes:
 ==============================
-GameSpace: Limit game touch tuning and the ratio gesture to fullscreen games
-Shell: FloatingWindows: Keep closed floating windows in Recents instead of ending the app
-Shell: FloatingWindows: Switch to a mini window only when the handle reaches a corner
-Shell: FloatingWindows: Keep Back on the floating window after you swipe in the system bars
-SystemUI: DynamicIsland: Show padded media action icons at the same size as the others
-SystemUI: Play a single click when a power button long press opens the assistant
-SystemUI: Dismiss the accessory connected popup right after pairing completes
-Spoofing: Use Beta fingerprints when the Canary ones have expired
-Spoofing: TrickyStore: Check fetched keyboxes for expiry and revocation and try more sources
+SystemUI: One UI QS: Replace the tile pages with one area that slides open from a bar
+SystemUI: One UI QS: Edit the whole panel on a grid: move and resize tiles, sliders and the area
+SystemUI: One UI QS: Show the clock, date and buttons in the header of the open panel
+SystemUI: One UI QS: Give the collapsed panel a clock, one row of small tiles and a slim slider
+SystemUI: ColorOS QS: Edit tiles in the panel's own layout and resize them with a handle
+SystemUI: ColorOS QS: Add 2x2 tiles and more sizes for the sliders, ringer and My Devices
+SystemUI: ColorOS QS, One UI QS: Open slider and media details with a long press
+SystemUI: Harmony QS, MyUI QS: Move and resize the whole panel on a grid, like One UI QS
+SystemUI: ColorOS QS, One UI QS: Keep the notification buttons at the bottom of the screen
+SystemUI: QS: Change brightness and volume only by dragging a slider, not by tapping it
+SystemUI: Volume: Show the call slider only during calls and mute with the slider icon
+SystemUI: Use light text on Liquid Glass in the light theme
+SystemUI: QS: Fix hard-to-read text and icons on styled, blurred and tinted panels
+SystemUI: DynamicIsland: Switch chips by swiping the island and dismiss them by swiping the popup
+Shell: FloatingWindows: Animate windows to and from their handles and remember handle places
+Shell: FloatingWindows: Close minimized windows by dragging them to the dismiss target
+Shell: FloatingWindows: Move windows along with the keyboard
+Shell: Add a split screen button to the picture-in-picture menu
+Shell: Fix picture-in-picture windows getting stuck after an interrupted move or resize
+Shell: Desktop: Remember window bounds per orientation and snap to halves in portrait
+Shell: Desktop: Leave desktop mode when Recents closes the last window
+GameSpace: Add music controls and a custom crosshair
+GameSpace: Name the caller and count down before calls are handled automatically
+GameSpace: Show game settings buttons and all settings categories at once on tablets
+Updater: Show what changed in an update by section, also after installing it
 
 Notable ROM changes:
 ==============================
-SystemUI: Center volume dialog vertically and prevent landscape clipping
-SystemUI: Match per-app volume button style and tint with settings button
-PixelDeviceRepository: Read beta OTA metadata from anywhere in the zip
-DeskClock: Fix landscape layout stopwatch fab colors
+SystemUI: Blur the lockscreen shortcuts and the notification shelf
+SystemUI: Pulse: Keep Visualizer attached across UI transitions during playback
+SystemUI: Don't auto-expand Dynamic Bar for calls during games
+SystemUI: fix mobile data QS tile removal at boot
+Bluetooth: Add high bitrate SBC Dual Channel (SBC-XQ)
+Evolver: Add shortcuts to signal, Wi-Fi, battery icon, icon pack and charging animation themes
+Settings: Add back gesture arrow style shortcut
+LineageParts: Warn before disabling lock screen
