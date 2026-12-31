@@ -1,76 +1,33 @@
-This is Evolution X 12.6, Android 17 QPR2 with December 2026 security patches
+Synkaeon 1.0, first release
+
+Highlights:
+==============================
+- This unofficial Evolution X build is now based on Synkaeon
+- Evolver is now Aeon Lab, with redesigned pages
+- New Synkaeon look, logo and boot animation
+- Bubble notifications: open apps in a bubble from their notification
+- Both shade panels follow the finger when you swipe between them
+- Quick Share: AirDrop support for Apple devices is now enabled
+- Circle to Search: scroll and translate is now available
+- Breidablik: stack several widgets in one place and swipe between them
+- Breidablik: pinch the home screen to rearrange and tidy up its pages
+- Breidablik: choose the size of open folders and how they show notifications
+- Split screen: move floating windows and apps from the taskbar into a free pane
+- Floating windows: tap a mini window once to restore it
+- Desktop mode: the taskbar stays when all windows are minimized
+- Smoother notification shade: performance boosts now match the refresh rate
+- Update notifications show the changelog
+- Fixed floating window handles that stayed on screen or flashed
+- Fixed wireless display failing to connect
+- Fixed a black area after closing apps in split screen
+- Flashlight brightness changes at every level, up to full
+- Legion Halo: notifications show on the ring while an effect is running
+- Dolby: switching profiles restores all settings
 
 Notes:
 ==============================
-- LineageOS-based source.
-- Always dirty flash at your own risk. If your device bootloops, revert to an older build that boots.
-- Includes Dolby Atmos and Dolby Vision.
-- Sandbox settings from earlier builds are not carried over. Set up Sandbox again after updating.
-- Unless a major issue comes up, this is the last Evolution X build. I plan to move to a new project next.
-
-Device changes:
-==============================
-Kernel: Update to Linux 6.18.39
-Display: Fix changing the resolution of external displays
-Display: Allow more than 4K and 60 Hz on external displays
-Display: Stop the wallpaper from shifting sideways while the screen is still
-Touch: Turn the screen on faster
-Haptics: Fix vibrations that were cut short or lost when repeated quickly
-GameTuning: Compare recordings made with the same preset
-GameTuning: Offer to restart the game when a preset changes its launch settings
-
-Unofficial ROM changes:
-==============================
-Launcher: Replace Pixel Launcher with Breidablik, a highly customizable open-source launcher
-AppDataBackup: Back up the home screen, Sandbox, Game Space, Game Tuner and Dolby Atmos
-CloneManager: Allow up to four clones per app
-SystemUI: ColorOS QS, One UI QS: Bring the look much closer to the original designs
-SystemUI: ColorOS QS, One UI QS: Match tile, icon, slider and media card layouts to the originals
-SystemUI: Liquid Glass: Bring the ColorOS and iOS looks closer to the original designs
-SystemUI: QS: Fit the new panels to large screens, with one width for all styles
-SystemUI: Volume: Use the full-height slider in landscape on large screens
-SystemUI: QS: Close the panel without delay when the opened app rotates the screen
-SystemUI: DynamicIsland: Always show the redesigned media card
-GameSpace: Lock touch with a tile or after idle time
-GameSpace: Change the FPS limit and add shortcuts to the mini bar
-GameSpace: Add a compact and touch-through performance overlay
-GameSpace: Tell when the device is hot
-GameSpace: Open Game Tuner from the Game Space settings
-Spoofing: Add an automatic TrickyStore switch that turns it off with a valid Canary fingerprint
-Launcher: Gather the wallpaper options of Evolver on the wallpaper page of the launcher settings
-Evolver: Show tablets and the real look of each QS style in the preview pictures
-Evolver: Choose between Dynamic Island and Dynamic Bar on one page
-Evolver: Fix palette saturation, hue and tone sliders that had no effect
-Settings: Move gesture, button, notification and display options from Evolver to their own pages
-Settings: Reorganize the display, sound, notification, battery, lock screen and gesture pages
-Settings, Evolver, Launcher: Link to related settings at the bottom of pages
-BCR: Name the app after call recording in translated languages
-Settings, Evolver: Turn off or hide options without effect and tell the reason
-Settings, Evolver: Correct and simplify the descriptions of options
-Settings, Launcher: Offer one list of actions for buttons and gestures, with new actions added
-Settings: Turn off the screen by double tap on the home and lock screens with a single switch
-Settings: Choose an action for a double tap on the status bar
-Settings: Fix options that changed on their own when their page was opened
-Updater: Open the changelog from Settings
-
-Notable ROM changes:
-==============================
-Rebase to Android 17 QPR2
-audiopolicy: Record videos with a connected USB microphone
-Camera: Keep 60fps preview in high speed sessions
-Evolver: About: Add donors
-Evolver: Add tint, blur, highlight and edge options for Liquid Glass
-Evolver: Drop the Classic Quick Settings style
-Evolver: PIF: Point out values that don't match the fingerprint
-Evolver: Use the Material 3 and SettingsLib features of QPR2
-LauncherApps: Fix Hide App and Sandbox app hiding
-Settings: Add the stock App Lock page to Apps
-Sidebar: Add an option to hide the handle when it is not used
-Switch to the new Sandbox package
-SystemUI: Add Motorola, NothingOS and Plasma volume panel styles
-SystemUI: Add the Origin look to the Remix panel style
-SystemUI: Enable dual shade
-SystemUI: Keep the Smart Pixels grid out of screenshots
-SystemUI: QS: Rebuild the panel styles on a modular engine with one editor for tiles and controls
-themes: Add Acherus, Hollow, Liv and Pavlova signal and Wi-Fi icons
-vendor: gms: Update from kodiak CP4A.261205.008.B2
+- Coming from Evolution X: only the 12/29 build can install this with the Updater.
+- Some settings may go back to their defaults.
+- Includes ZUXOS 2.5 firmware (ZUXOS_2.5.10.084_261119_PRC).
+- Google Apps are included, do not flash GApps.
+- Report bugs with a log in https://github.com/Lenovo-SM8850/android_device_lenovo_baldur/issues
